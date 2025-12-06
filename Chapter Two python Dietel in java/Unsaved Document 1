@@ -1,0 +1,6 @@
+import java.util.Scanner;
+
+public class Ques2{
+    public static void main(String[]args){
+    int name = 78;
+    Scanner scanner = new Scanner(System.in);
